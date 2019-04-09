@@ -5,12 +5,20 @@
 **Interested**
 * \<your name\>
 
+
+## Bike2Bike Navigation App
+
+My idea is inspired by an example presented during the lecture, where the handlebar of the bike is vibrating when the user needs to turn left or right. I had the idea to connect several bikes to make the navigation of bike tours in bigger groups easier. The application would be excursions for tourist groups or school classes. In the second example, the teacher is using the app to determine the path of the bike tour and to connect all the bikes to it and the students receive light or vibrating signals on their bikes. If a student is too far away from the group the teacher gets a notification.
+
+**Interested**
+* Stephanie
+
 ## IoThon
 
 [IoThon](https://iothon.io/about/) will take place in Helsinki from May 3-5. IoThon 2019 is a 5G and IoT based hackathon oriented for Master and Doctoral students. We encourage you to participate in this event as part of the software project. We will cover all travel costs to participate in Helsinki for one group (max. 4 students). More details, see [https://iothon.io/](https://iothon.io/). If you are interested, please contact Matthias Wählisch until April 10 to discuss logistics and further technical topics.
 
 **Interested**
-* \<your name\>
+* Stephanie
 
 
 ## Monitoring the Resource Public Key Infrastructure (RPKI)
