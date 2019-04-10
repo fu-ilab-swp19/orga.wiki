@@ -33,19 +33,19 @@ If you are interested in this topic, you will work on backend technologies or fr
 
 ## Projekt Zaja
 
-**Problem? **
+**Problem?**
 Produkt- und Servicebewertung nehmen in der Kaufentscheidung eine wichtige Rolle ein, aber: immer
 mehr Fake-Bewertungen, kaum jemand bewertet, die Qualität der Bewertungen ist sehr unterschiedlich.
 
-**Was ist Zaja? **
+**Was ist Zaja?**
 Zaja soll eine Chatbot-Lösung zur dynamischen Abfrage von Kundenbewertungen für Online-Shops und
 -Anbieter werden.
 
-**Wo stehen wir? **
+**Wo stehen wir?**
 Wir haben die Idee wissenschaftlich untersucht und ein erstes Konzept erstellt, was wir nun im
 Seminar umsetzen möchten.
 
-**Was sind die nächsten Schritte? **
+**Was sind die nächsten Schritte?**
 Suche nach Pilotkunden von mittleren oder kleineren Online-Shops/Herstellern in Berlin, die
 Entwicklung eines ersten Prototypen sowie die Validierung der Idee.
 
