@@ -29,3 +29,35 @@ If you are interested in this topic, you will work on backend technologies or fr
 
 **Interested**
 * \<your name\>
+
+
+## Projekt Zaja
+
+**Problem? **
+Produkt- und Servicebewertung nehmen in der Kaufentscheidung eine wichtige Rolle ein, aber: immer
+mehr Fake-Bewertungen, kaum jemand bewertet, die Qualität der Bewertungen ist sehr unterschiedlich.
+
+**Was ist Zaja? **
+Zaja soll eine Chatbot-Lösung zur dynamischen Abfrage von Kundenbewertungen für Online-Shops und
+-Anbieter werden.
+
+**Wo stehen wir? **
+Wir haben die Idee wissenschaftlich untersucht und ein erstes Konzept erstellt, was wir nun im
+Seminar umsetzen möchten.
+
+**Was sind die nächsten Schritte? **
+Suche nach Pilotkunden von mittleren oder kleineren Online-Shops/Herstellern in Berlin, die
+Entwicklung eines ersten Prototypen sowie die Validierung der Idee.
+
+**Wer sind wir?**
+Chris (25) und Max (25), Master-Studenten Wirtschaftsinformatik.
+
+**Wen suchen wir?**
+Mitgestalter und Unterstützer- Jeder der Fragen oder Interesse hat, kann uns per Telefon (0178 29
+400 53) oder Email: max.schubert@fu-berlin.de erreichen.
+
+**Interested**
+* Max
+* Chris
+* \<your name\>
+
