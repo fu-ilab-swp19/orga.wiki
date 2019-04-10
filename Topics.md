@@ -12,13 +12,14 @@ My idea is inspired by an example presented during the lecture, where the handle
 
 **Interested**
 * Stephanie
-* Dor
 ## IoThon
 
 [IoThon](https://iothon.io/about/) will take place in Helsinki from May 3-5. IoThon 2019 is a 5G and IoT based hackathon oriented for Master and Doctoral students. We encourage you to participate in this event as part of the software project. We will cover all travel costs to participate in Helsinki for one group (max. 4 students). More details, see [https://iothon.io/](https://iothon.io/). If you are interested, please contact Matthias Wählisch until April 10 to discuss logistics and further technical topics.
 
 **Interested**
 * Stephanie
+* Dor
+
 
 
 ## Monitoring the Resource Public Key Infrastructure (RPKI)
