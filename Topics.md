@@ -77,5 +77,5 @@ The idea is to develop an application (web-app and/or android app) that displays
 There is an additional idea to extend the frontend for organisational purpose. One example is to add a function asking everyone in a household using this app if they want a coffee. One can go and make coffee for everyone then. The app informs everyone when coffee ready.
 
 **Interested**
-*Dorian
-*Sebastian
+* Dorian
+* Sebastian
