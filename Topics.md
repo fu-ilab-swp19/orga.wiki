@@ -78,6 +78,7 @@ In the modular kitchen and shops refrigerator plays a major role in preserving f
 * Wessam
 * Mohannad Nouh
 * Aleks
+* Constantin
 
 ## Kitchen appliance App
 
