@@ -67,6 +67,7 @@ Mitgestalter und Unterstützer- Jeder der Fragen oder Interesse hat, kann uns pe
 * Max
 * Chris
 * jannis
+* Simon
 * \<your name\>
 
 
@@ -91,3 +92,4 @@ There is an additional idea to extend the frontend for organisational purpose. O
 * Sebastian
 * Dhruti
 * János
+* Simon
