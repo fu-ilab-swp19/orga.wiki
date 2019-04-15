@@ -90,3 +90,4 @@ There is an additional idea to extend the frontend for organisational purpose. O
 * Dorian
 * Sebastian
 * Dhruti
+* János
