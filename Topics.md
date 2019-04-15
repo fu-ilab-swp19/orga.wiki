@@ -93,3 +93,4 @@ There is an additional idea to extend the frontend for organisational purpose. O
 * Dhruti
 * János
 * Simon
+* Marco
