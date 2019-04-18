@@ -98,3 +98,12 @@ doriaw95@zedat.fu-berlin.de
 * Simon
 * Marco
 * Tomislav
+
+## Watering System
+
+We want to build a watering system for plants like it was mentioned in the lecture. The idea is to have a sensor for humidity and temperature in the ground near the plants. Additionally we could use weather data for information gathering. We want to use this information, so we know when to water the plants. In this case, we want to activate a water pump to water the plants. For the communication between the sensor and the pump we want to use a gateway node. When there is time left at the end, we are planning on a web presentation for the data.
+
+**Interested**
+* Nils
+* Alex 
+* Markus
