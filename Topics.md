@@ -67,7 +67,6 @@ Mitgestalter und Unterstützer- Jeder der Fragen oder Interesse hat, kann uns pe
 * Max
 * Chris
 * jannis
-* Simon
 * \<your name\>
 
 
@@ -107,4 +106,4 @@ We want to build a watering system for plants like it was mentioned in the lectu
 * Nils
 * Alex 
 * Markus
-* Simon
+* Simon (simod87@zedat.fu-berlin.de)
