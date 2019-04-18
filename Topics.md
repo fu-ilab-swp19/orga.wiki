@@ -107,3 +107,4 @@ We want to build a watering system for plants like it was mentioned in the lectu
 * Nils
 * Alex 
 * Markus
+* Simon
