@@ -16,7 +16,7 @@ My idea is inspired by an example presented during the lecture, where the handle
 * jannis
 * János
 * Moritzw
-* Tomislav 
+* Tomislav (tomcos2014@zedat.fu-berlin.de)
 
 ## IoThon
 
@@ -96,7 +96,7 @@ doriaw95@zedat.fu-berlin.de
 * János
 * Simon
 * Marco
-* Tomislav
+* Tomislav (tomcos2014@zedat.fu-berlin.de)
 
 ## Watering System
 
