@@ -79,7 +79,7 @@ In the modular kitchen and shops refrigerator plays a major role in preserving f
 * Wessam
 * Mohannad Nouh
 * Aleks
-* Constantin
+* Constantin (c.schneider@fu-berlin.de)
 
 ## Kitchen appliance App
 
@@ -107,3 +107,4 @@ We want to build a watering system for plants like it was mentioned in the lectu
 * Alex 
 * Markus
 * Simon (simod87@zedat.fu-berlin.de)
+* Constantin (c.schneider@fu-berlin.de)
