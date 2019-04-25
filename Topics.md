@@ -64,10 +64,9 @@ Mitgestalter und Unterstützer- Jeder der Fragen oder Interesse hat, kann uns pe
 400 53) oder Email: max.schubert@fu-berlin.de erreichen.
 
 **Interested**
-* Max
-* Chris
-* jannis
-* \<your name\>
+* Max Schubert
+* Chris Steden
+* Nicolo Knapp
 
 
 
