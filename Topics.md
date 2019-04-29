@@ -12,7 +12,7 @@ My idea is inspired by an example presented during the lecture, where the handle
 
 **Interested**
 * Stephanie
-* Marco
+* Marco (marco.stoeckler@fu-berlin.de)
 * jannis
 * János
 * Moritzw
