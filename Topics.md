@@ -107,4 +107,3 @@ We want to build a watering system for plants like it was mentioned in the lectu
 * Markus
 * Moritzw
 * Simon (simod87@zedat.fu-berlin.de)
-* Constantin (c.schneider@fu-berlin.de)
