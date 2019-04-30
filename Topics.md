@@ -95,7 +95,6 @@ doriaw95@zedat.fu-berlin.de
 * János
 * Simon
 * Marco
-* Tomislav (tomcos2014@zedat.fu-berlin.de)
 * Dawid
 
 ## Watering System
