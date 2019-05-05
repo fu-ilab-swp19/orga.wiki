@@ -90,7 +90,6 @@ doriaw95@zedat.fu-berlin.de
 * Dorian
 * Sebastian
 * Dhruti
-* János
 * Simon
 * Dawid
 
