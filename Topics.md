@@ -11,11 +11,9 @@
 My idea is inspired by an example presented during the lecture, where the handlebar of the bike is vibrating when the user needs to turn left or right. I had the idea to connect several bikes to make the navigation of bike tours in bigger groups easier. The application would be excursions for tourist groups or school classes. In the second example, the teacher is using the app to determine the path of the bike tour and to connect all the bikes to it and the students receive light or vibrating signals on their bikes. If a student is too far away from the group the teacher gets a notification.
 
 **Interested**
-* Stephanie
 * Marco (marco.stoeckler@fu-berlin.de)
-* jannis
-* János
-* Moritzw
+* János Brodbeck (janos.brodbeck@fu-berlin.de)
+* Moritz
 * Tomislav (tomcos2014@zedat.fu-berlin.de)
 
 ## IoThon
