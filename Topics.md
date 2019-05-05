@@ -94,7 +94,6 @@ doriaw95@zedat.fu-berlin.de
 * Dhruti
 * János
 * Simon
-* Marco
 * Dawid
 
 ## Watering System
