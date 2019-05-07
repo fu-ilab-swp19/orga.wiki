@@ -13,7 +13,7 @@ My idea is inspired by an example presented during the lecture, where the handle
 **Interested**
 * Marco (marco.stoeckler@fu-berlin.de)
 * János Brodbeck (janos.brodbeck@fu-berlin.de)
-* Moritz
+* Moritzw (moritz.w@fu-berlin.de)
 * Tomislav (tomcos2014@zedat.fu-berlin.de)
 
 ## IoThon
@@ -101,5 +101,4 @@ We want to build a watering system for plants like it was mentioned in the lectu
 * Nils
 * Alex 
 * Markus
-* Moritzw
 * Simon (simod87@zedat.fu-berlin.de)
