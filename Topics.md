@@ -65,6 +65,7 @@ Mitgestalter und Unterstützer- Jeder der Fragen oder Interesse hat, kann uns pe
 * Max Schubert
 * Chris Steden
 * Nicolo Knapp
+* Stephanie Hohenberg
 
 
 
