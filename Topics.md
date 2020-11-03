@@ -1,5 +1,3 @@
-**Please, choose at least one topic.**
-
 ## \<Your Topic\>
 
 \<brief description\>
